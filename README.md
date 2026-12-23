@@ -1,16 +1,31 @@
-# grocery_shop_app
+# Flutter Grocery Shop UI
 
-A new Flutter project.
+An early Flutter interface prototype for a grocery delivery app. It demonstrates an onboarding screen and a basic storefront layout using Material widgets.
 
-## Getting Started
+## What's included
 
-This project is a starting point for a Flutter application.
+- Intro screen with an illustration and a Get Started action.
+- Navigation to a home screen with a greeting and fresh-items section.
+- Bundled grocery imagery.
 
-A few resources to get you started if this is your first Flutter project:
+The product grid, shopping cart, checkout and backend are not implemented.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Getting started
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Use Flutter with Dart 3.1.3 or newer (below 4.0). From the repository root:
+
+```bash
+flutter pub get
+flutter run
+```
+
+Select an emulator, connected device or supported Flutter target.
+
+## Structure
+
+- `lib/main.dart` — app entry point.
+- `lib/pages/intro_page.dart` — onboarding.
+- `lib/pages/Home_page.dart` — storefront layout.
+- `lib/images/` — bundled image assets.
+
+This is an educational UI prototype, not a production grocery service.
